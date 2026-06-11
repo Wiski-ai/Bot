@@ -33,7 +33,7 @@ async function runTest() {
                 
                 // On cherche l'iframe
                 const frameElement = await page.waitForSelector('iframe', { timeout: 5000 });
-                if (frameElement) console.log(" Iframe Weezevent détectée !");
+                if (frameElement) console.log(" Iframe TON_SITE détectée !");
                 
             } catch (e) {
                 console.log(" Page chargée, mais l'iframe n'est pas encore active (normal si la vente est fermée).");
